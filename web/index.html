@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>VisualML - Algorithmen</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <div class="container">
+        <div class="eyebrow">VisualML</div>
+        <h1>Algorithmen-Liste</h1>
+        <p class="subtitle">
+          Suche, filtere und plane die Visualisierungen. Die Liste zeigt alle
+          Algorithmen und Konzepte, die implementiert werden sollen.
+        </p>
+        <div class="search-bar">
+          <input
+            id="searchInput"
+            type="search"
+            placeholder="Suche z. B. svm, pca, roc auc, knn"
+            autocomplete="off"
+          />
+          <button id="clearBtn" type="button">Clear</button>
+        </div>
+        <div class="meta">
+          <span id="resultCount">0 Eintraege</span>
+          <span class="dot">?</span>
+          <span id="categoryCount">0 Kategorien</span>
+          <span class="dot">?</span>
+          <span id="updatedAt">Stand: -</span>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <div id="emptyState" class="empty" hidden>
+        <h2>Keine Treffer</h2>
+        <p>Versuche kuerzere Begriffe oder Abkuerzungen wie "svm" oder "pca".</p>
+      </div>
+      <section id="categories" class="grid"></section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <span>VisualML - Work in progress</span>
+      </div>
+    </footer>
+
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>

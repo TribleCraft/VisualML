@@ -1,0 +1,167 @@
+{
+  "updated": "2026-02-02",
+  "categories": [
+    {
+      "id": "supervised-learning",
+      "name": "Supervised Learning",
+      "items": [
+        {"label": "Linear Regression"},
+        {"label": "Logistic Regression"},
+        {"label": "Support Vector Machines (SVM)"},
+        {"label": "Decision Trees / CART"},
+        {"label": "Random Forests"},
+        {"label": "AdaBoost"},
+        {"label": "Gradient Boosting"},
+        {"label": "XGBoost"},
+        {"label": "CatBoost"},
+        {"label": "K-Nearest Neighbors"},
+        {"label": "Naive Bayes"},
+        {"label": "Gaussian Naive Bayes"}
+      ]
+    },
+    {
+      "id": "model-evaluation-fundamentals",
+      "name": "Model Evaluation & Fundamentals",
+      "items": [
+        {"label": "Cross Validation"},
+        {"label": "Confusion Matrix"},
+        {"label": "Sensitivity & Specificity"},
+        {"label": "Precision & Recall"},
+        {"label": "ROC & AUC"},
+        {"label": "Bias & Variance"},
+        {"label": "Entropy"},
+        {"label": "Mutual Information"},
+        {"label": "Regularization (L1, L2, Elastic Net)"}
+      ]
+    },
+    {
+      "id": "unsupervised-clustering-dimred",
+      "name": "Unsupervised Learning & Clustering / Dimensionality Reduction",
+      "items": [
+        {"label": "Principal Component Analysis (PCA)"},
+        {"label": "Multi-Dimensional Scaling (MDS)"},
+        {"label": "t-SNE"},
+        {"label": "UMAP"},
+        {"label": "Hierarchical Clustering"},
+        {"label": "K-Means Clustering"},
+        {"label": "DBSCAN"}
+      ]
+    },
+    {
+      "id": "optimization-training-concepts",
+      "name": "Optimization / Training Concepts",
+      "items": [
+        {"label": "Gradient Descent"},
+        {"label": "Stochastic Gradient Descent"},
+        {"label": "One-Hot / Label Encoding"},
+        {"label": "Target Encoding"}
+      ]
+    },
+    {
+      "id": "misc-similarity",
+      "name": "Misc / Similarity",
+      "items": [
+        {"label": "Cosine Similarity"}
+      ]
+    },
+    {
+      "id": "grundlegende-konzepte",
+      "name": "Grundlegende Konzepte",
+      "items": [
+        {"label": "A Gentle Introduction to Machine Learning"},
+        {"label": "Machine Learning Fundamentals: Cross Validation"},
+        {"label": "Machine Learning Fundamentals: The Confusion Matrix"},
+        {"label": "Machine Learning Fundamentals: Sensitivity and Specificity"},
+        {"label": "The Sensitivity, Specificity, Precision, Recall Sing-a-Long"},
+        {"label": "Machine Learning Fundamentals: Bias and Variance"},
+        {"label": "ROC and AUC"},
+        {"label": "ROC and AUC in R"},
+        {"label": "Entropy"},
+        {"label": "Mutual Information"},
+        {"label": "Regularization (L2 Ridge, L1 Lasso, Elastic-Net)"}
+      ]
+    },
+    {
+      "id": "lineare-probabilistische-modelle",
+      "name": "Lineare & Probabilistische Modelle",
+      "items": [
+        {"label": "Linear Discriminant Analysis (LDA)"},
+        {"label": "Logistic Regression"},
+        {"label": "Logistic Regression, Details (Coefficients, Maximum Likelihood, R-squared)"},
+        {"label": "Saturated Models and Deviance Statistics"},
+        {"label": "Deviance Residuals"},
+        {"label": "Linear Models (Regression etc. - auch unter Statistics Fundamentals)"}
+      ]
+    },
+    {
+      "id": "dimensionality-reduction",
+      "name": "Dimensionality Reduction",
+      "items": [
+        {"label": "Principal Component Analysis (PCA) - Step-by-Step"},
+        {"label": "PCA in R / Python"},
+        {"label": "PCA - Practical Tips"},
+        {"label": "Multi-Dimensional Scaling (MDS) and PCoA"},
+        {"label": "t-SNE"},
+        {"label": "UMAP (Part 1 & 2)"}
+      ]
+    },
+    {
+      "id": "clustering-similarity",
+      "name": "Clustering & Similarity",
+      "items": [
+        {"label": "Heatmaps (Interpretation)"},
+        {"label": "Hierarchical Clustering"},
+        {"label": "K-Means Clustering"},
+        {"label": "Clustering with DBSCAN"},
+        {"label": "Cosine Similarity"}
+      ]
+    },
+    {
+      "id": "supervised-tree-based-models",
+      "name": "Supervised Tree-Based Models",
+      "items": [
+        {"label": "Decision and Classification Trees"},
+        {"label": "Decision Trees Part 2: Feature Selection and Missing Data"},
+        {"label": "Regression Trees"},
+        {"label": "How to Prune Trees"},
+        {"label": "Classification Trees in Python"},
+        {"label": "Random Forests Part 1 & Part 2"},
+        {"label": "Random Forests in R"},
+        {"label": "AdaBoost"},
+        {"label": "Gradient Boost (Parts 1-4)"},
+        {"label": "XGBoost (Parts 1-4)"},
+        {"label": "XGBoost in Python"},
+        {"label": "CatBoost Part 1 & 2"}
+      ]
+    },
+    {
+      "id": "knn-naive-bayes",
+      "name": "k-Nearest Neighbors & Naive Bayes",
+      "items": [
+        {"label": "K-Nearest Neighbors"},
+        {"label": "Naive Bayes"},
+        {"label": "Gaussian Naive Bayes"}
+      ]
+    },
+    {
+      "id": "support-vector-machines",
+      "name": "Support Vector Machines",
+      "items": [
+        {"label": "Support Vector Machines (SVM)"},
+        {"label": "SVM Part 2: Polynomial Kernel"},
+        {"label": "SVM Part 3: RBF Kernel"},
+        {"label": "SVM in Python"}
+      ]
+    },
+    {
+      "id": "optimization-training",
+      "name": "Optimization & Training",
+      "items": [
+        {"label": "The Chain Rule"},
+        {"label": "Gradient Descent"},
+        {"label": "Stochastic Gradient Descent"},
+        {"label": "One-Hot, Label, Target Encoding"}
+      ]
+    }
+  ]
+}
